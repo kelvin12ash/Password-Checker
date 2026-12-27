@@ -6,11 +6,9 @@ A small C program that rates a password as weak, moderate or strong.
 
 ## Download
 
-Get the file for your system from the **Releases** page of this repository.
+Get the file for your system from the **Releases** page of this repository(only windows).
 
-- **Windows:** run `password_checker-windows.exe`. SmartScreen may warn because the file is unsigned.
-- **Linux (x86-64):** `chmod +x password_checker-linux && ./password_checker-linux`
-- **macOS (Apple Silicon):** `chmod +x password_checker-macos && ./password_checker-macos`. If it is blocked, allow it in System Settings > Privacy & Security.
+- **Windows:** run `password_checker-windows.exe`. SmartScreen may warn because the file is unsigned..
 
 ## Build from source
 
